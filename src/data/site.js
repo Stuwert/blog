@@ -1,6 +1,14 @@
 require("dotenv").config();
 
+// Career start date. Years of experience round up from here, so the
+// number on the site stays current on every build.
+const careerStart = new Date("2015-10-01");
+const msPerYear = 365.25 * 24 * 60 * 60 * 1000;
+const yearsOfExperience = Math.ceil((Date.now() - careerStart) / msPerYear);
+
 module.exports = {
+  careerStart: careerStart.toISOString().slice(0, 10),
+  yearsOfExperience,
   name: "Stuart Urback",
   description: "The hosting spot for my ",
   url: "https://urback.net",
