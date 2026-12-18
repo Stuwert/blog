@@ -62,6 +62,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.setLibrary("md", markdownLib);
 
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
+  eleventyConfig.addPassthroughCopy({ "src/resume.pdf": "resume.pdf" });
   eleventyConfig.setServerOptions({ watch: [manifestPath] });
 
   eleventyConfig.addShortcode("bundledcss", function () {
