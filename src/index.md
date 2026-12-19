@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "Engineer and leader in benefits, health care and payments"
-description: "Stuart Urback is a Staff Software Engineer in Denver who turns complex rules into navigable systems. Writing on engineering leadership and system design."
+description: "Stuart Urback is a Staff Software Engineer in Colorado who turns complex rules into navigable systems. Writing on engineering leadership and system design."
 ---
 
 # Hi, I'm Stuart!
