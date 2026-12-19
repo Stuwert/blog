@@ -6,4 +6,4 @@ description: "Stuart Urback is a Staff Software Engineer in Denver who turns com
 
 # Hi, I'm Stuart!
 
-Engineer and leader who turns complex rules into navigable systems across benefits, health care, and payments. I'm a Staff Software Engineer at Cedar in Denver with {{ site.yearsOfExperience }} years of experience, and I write here about engineering leadership, system design, and games.
+I'm a Staff Software Engineer at Cedar in Colorado with {{ site.yearsOfExperience }} years of experience turning rules into navigable, intelligent systems across benefits, health care, and payments. I write about engineering leadership, system design, and the occasional game.
